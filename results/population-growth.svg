@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="546" viewBox="0 0 960 546" role="img" aria-labelledby="title desc">
+<title id="title">The U.S. added fewer people in 2026</title>
+<desc id="desc">A waterfall showing the change in annual population growth. A drop in net international migration more than accounts for the slowdown.</desc>
+<rect width="960" height="546" rx="18" fill="#101626"/>
+<g font-family="system-ui, sans-serif" fill="#f5f5ff">
+<text x="36" y="36" fill="#a9a3ff" font-size="13" font-weight="700" text-anchor="start">CENSUS VINTAGE 2026  /  POPULATION ESTIMATES</text>
+<text x="36" y="81" fill="#f5f5ff" font-size="37" font-weight="750" text-anchor="start">The U.S. added fewer people in 2026</text>
+<text x="36" y="110" fill="#aebbd3" font-size="17" font-weight="400" text-anchor="start">What changed in annual growth? July-to-July estimates, people</text>
+<path d="M102 380.0H924" stroke="#30394e" stroke-dasharray="4 4"/>
+<text x="90" y="385.0" fill="#aebbd3" font-size="13" font-weight="400" text-anchor="end">0</text>
+<path d="M102 324.0H924" stroke="#30394e" stroke-dasharray="4 4"/>
+<text x="90" y="329.0" fill="#aebbd3" font-size="13" font-weight="400" text-anchor="end">0.5M</text>
+<path d="M102 268.0H924" stroke="#30394e" stroke-dasharray="4 4"/>
+<text x="90" y="273.0" fill="#aebbd3" font-size="13" font-weight="400" text-anchor="end">1M</text>
+<path d="M102 212.0H924" stroke="#30394e" stroke-dasharray="4 4"/>
+<text x="90" y="217.0" fill="#aebbd3" font-size="13" font-weight="400" text-anchor="end">1.5M</text>
+<path d="M102 156.0H924" stroke="#30394e" stroke-dasharray="4 4"/>
+<text x="90" y="161.0" fill="#aebbd3" font-size="13" font-weight="400" text-anchor="end">2M</text>
+<rect x="145" y="180.32" width="128" height="199.68" fill="#746ffa" rx="1"/>
+<path d="M273 180.32H345" stroke="#7e8ba4" stroke-dasharray="4 4"/>
+<text x="209" y="171.32" fill="#f5f5ff" font-size="19" font-weight="700" text-anchor="middle">1,782,878</text>
+<text x="209" y="404" fill="#aebbd3" font-size="15" font-weight="400" text-anchor="middle">2025 growth</text>
+<rect x="345" y="179.23" width="128" height="1.09" fill="#63d2aa" rx="1"/>
+<path d="M473 179.23H545" stroke="#7e8ba4" stroke-dasharray="4 4"/>
+<text x="409" y="170.23" fill="#f5f5ff" font-size="19" font-weight="700" text-anchor="middle">+9,732</text>
+<text x="409" y="404" fill="#aebbd3" font-size="15" font-weight="400" text-anchor="middle">Natural change</text>
+<rect x="545" y="179.23" width="128" height="143.89" fill="#fb8977" rx="1"/>
+<path d="M673 323.12H745" stroke="#7e8ba4" stroke-dasharray="4 4"/>
+<text x="609" y="170.23" fill="#f5f5ff" font-size="19" font-weight="700" text-anchor="middle">−1,284,729</text>
+<text x="609" y="404" fill="#aebbd3" font-size="15" font-weight="400" text-anchor="middle">Intl. migration</text>
+<rect x="745" y="323.12" width="128" height="56.88" fill="#746ffa" rx="1"/>
+<text x="809" y="314.12" fill="#f5f5ff" font-size="19" font-weight="700" text-anchor="middle">507,881</text>
+<text x="809" y="404" fill="#aebbd3" font-size="15" font-weight="400" text-anchor="middle">2026 growth</text>
+<rect x="36" y="425" width="288" height="82" rx="9" fill="#1c263b"/>
+<text x="49" y="445" fill="#a9a3ff" font-size="12" font-weight="700" text-anchor="start">MOST PEOPLE ADDED</text>
+<text x="49" y="473" fill="#f5f5ff" font-size="23" font-weight="700" text-anchor="start">Texas</text>
+<text x="49" y="495" fill="#aebbd3" font-size="15" font-weight="400" text-anchor="start">+188,429 people</text>
+<rect x="336" y="425" width="288" height="82" rx="9" fill="#1c263b"/>
+<text x="349" y="445" fill="#a9a3ff" font-size="12" font-weight="700" text-anchor="start">FASTEST GROWTH RATE</text>
+<text x="349" y="473" fill="#f5f5ff" font-size="23" font-weight="700" text-anchor="start">Idaho</text>
+<text x="349" y="495" fill="#aebbd3" font-size="15" font-weight="400" text-anchor="start">+1.40%</text>
+<rect x="636" y="425" width="288" height="82" rx="9" fill="#1c263b"/>
+<text x="649" y="445" fill="#a9a3ff" font-size="12" font-weight="700" text-anchor="start">POPULATION DECLINED</text>
+<text x="649" y="473" fill="#f5f5ff" font-size="23" font-weight="700" text-anchor="start">18 places</text>
+<text x="649" y="495" fill="#aebbd3" font-size="15" font-weight="400" text-anchor="start">of 50 states and D.C.</text>
+<text x="36" y="531" fill="#aebbd3" font-size="12" font-weight="400" text-anchor="start">Source: U.S. Census Bureau, Vintage 2026. Domestic migration and residual contribute zero to the national bridge.</text>
+</g>
+</svg>

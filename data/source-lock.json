@@ -1,0 +1,12 @@
+{
+  "publisher": "U.S. Census Bureau, Population Estimates Program",
+  "vintage": 2026,
+  "release_date": "2026-12-17",
+  "filename": "NST-EST2026-ALLDATA.csv",
+  "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2026/state/totals/NST-EST2026-ALLDATA.csv",
+  "bytes": 62800,
+  "sha256": "cacbfeec147ad84e830597f231ded7dfce786e671deb5fa7372be3463ab08aec",
+  "snapshot_rows": 312,
+  "snapshot_bytes": 24806,
+  "snapshot_sha256": "264b09b81496ce2ad2d202295f23e0fc9d4ba89899a88ffaad452982a0e7169d"
+}
